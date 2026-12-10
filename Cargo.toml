@@ -1,0 +1,24 @@
+[package]
+name = "pq-proxy"
+version = "0.1.0"
+edition = "2021"
+description = "代理切换器：加载订阅、按地区测速、自动选最低延迟地区，规则/全局模式一键切换"
+license = "MIT"
+
+[[bin]]
+name = "pq-proxy"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+base64 = "0.22"
+url = "2"
+percent-encoding = "2"
+winreg = "0.5"
+winapi = { version = "0.3", features = ["wininet"] }
+rfd = "0.14"
+
+[profile.release]
+opt-level = 2
